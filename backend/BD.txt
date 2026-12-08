@@ -2,7 +2,7 @@
 -- TABLA DE USUARIOS / ESTUDIANTES
 -- ===============================
 CREATE TABLE estudiantes (
-  id INT PRIMARY KEY AUTO_INCREMENT,
+  id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
   nombre VARCHAR(100) NOT NULL,
   matricula VARCHAR(20) NOT NULL UNIQUE,
   correo VARCHAR(100) NOT NULL UNIQUE,
@@ -15,7 +15,7 @@ CREATE TABLE estudiantes (
 -- TABLA DE ASIGNATURAS
 -- ===============================
 CREATE TABLE asignaturas (
-  id INT PRIMARY KEY AUTO_INCREMENT,
+  id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
   codigo VARCHAR(10) NOT NULL UNIQUE,
   nombre VARCHAR(100) NOT NULL,
   semestre INT NOT NULL,
@@ -29,7 +29,7 @@ CREATE TABLE asignaturas (
 -- (Relación muchos a muchos entre asignaturas)
 -- ===============================
 CREATE TABLE requisitos (
-  id INT PRIMARY KEY AUTO_INCREMENT,
+  id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
   asignatura_id INT NOT NULL,
   requisito_id INT NOT NULL,
   FOREIGN KEY (asignatura_id) REFERENCES asignaturas(id) ON DELETE CASCADE,
@@ -42,11 +42,11 @@ CREATE TABLE requisitos (
 -- (Vincula estudiantes con asignaturas)
 -- ===============================
 CREATE TABLE calificaciones (
-  id INT PRIMARY KEY AUTO_INCREMENT,
+  id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
   estudiante_id INT NOT NULL,
   asignatura_id INT NOT NULL,
   calificacion DECIMAL(5,2) DEFAULT NULL,
-  completada BOOLEAN DEFAULT 0,
+  completada BOOLEAN DEFAULT FALSE,
   FOREIGN KEY (estudiante_id) REFERENCES estudiantes(id) ON DELETE CASCADE,
   FOREIGN KEY (asignatura_id) REFERENCES asignaturas(id) ON DELETE CASCADE,
   CONSTRAINT uc_calificacion UNIQUE (estudiante_id, asignatura_id)

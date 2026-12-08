@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1300" viewBox="0 0 1600 1300" role="img" aria-labelledby="title description">
+  <title id="title">Modelo de datos del seguimiento académico</title>
+  <desc id="description">Diagrama entidad-relación con cuentas, catálogo versionado, prerrequisitos, historial de intentos y planificación académica.</desc>
+  <defs>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; fill: #172033; }
+      .page-title { font-size: 30px; font-weight: 700; }
+      .subtitle { font-size: 15px; fill: #536179; }
+      .section { font-size: 17px; font-weight: 700; fill: #34506f; letter-spacing: .5px; }
+      .card { fill: #fff; stroke: #ccd6e2; stroke-width: 1.5; }
+      .card-head { fill: #eaf1f8; }
+      .card-title { font-size: 16px; font-weight: 700; fill: #173a5e; }
+      .field { font-size: 13px; fill: #334155; }
+      .key { font-weight: 700; fill: #a34a15; }
+      .relation { fill: none; stroke: #78879b; stroke-width: 2; }
+      .rel-label-bg { fill: #fff; }
+      .rel-label { font-size: 12px; font-weight: 600; fill: #526276; }
+      .note { font-size: 13px; fill: #46566d; }
+      .note-strong { font-weight: 700; fill: #173a5e; }
+      .legend { font-size: 12px; fill: #536179; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1300" fill="#f5f8fc"/>
+  <text x="40" y="48" class="page-title">Modelo de datos · seguimiento académico</text>
+  <text x="40" y="76" class="subtitle">Esquema PostgreSQL propuesto · relaciones principales y campos clave</text>
+
+  <text x="40" y="120" class="section">CUENTAS</text>
+  <text x="400" y="120" class="section">CATÁLOGO ACADÉMICO</text>
+  <text x="835" y="120" class="section">MATERIAS Y REQUISITOS</text>
+  <text x="1240" y="120" class="section">HISTORIAL Y PLANIFICACIÓN</text>
+
+  <!-- Relaciones: se dibujan antes de las entidades para que queden al fondo. -->
+  <g class="relation">
+    <path d="M190 325 V395"/>
+    <path d="M345 445 H370 V95 H1215 V350 H1240"/>
+    <path d="M595 280 V300 H380 V650 H400"/>
+    <path d="M790 430 H810 V550 H390 V700 H400"/>
+    <path d="M790 700 H815 V260 H835"/>
+    <path d="M600 510 V900"/>
+    <path d="M1015 370 V455"/>
+    <path d="M1015 600 V700"/>
+    <path d="M1195 325 H1220 V650 H1240"/>
+    <path d="M1195 320 H1230 V770 H1195"/>
+    <path d="M345 745 H380 V850 H1220 V700 H1240"/>
+    <path d="M345 780 H390 V880 H1220 V980 H1240"/>
+    <path d="M790 780 H815 V860 H1225 V400 H1240"/>
+    <path d="M1400 440 V570"/>
+    <path d="M1560 350 H1580 V980 H1560"/>
+    <path d="M1560 700 H1590 V1185 H1560"/>
+    <path d="M1195 330 H1205 V1185 H1240"/>
+    <path d="M1400 1075 V1120"/>
+  </g>
+
+  <!-- Etiquetas de cardinalidad -->
+  <g>
+    <rect x="194" y="348" width="36" height="18" rx="4" class="rel-label-bg"/>
+    <text x="198" y="362" class="rel-label">1:1</text>
+    <rect x="700" y="250" width="36" height="18" rx="4" class="rel-label-bg"/>
+    <text x="704" y="264" class="rel-label">1:N</text>
+    <rect x="700" y="570" width="36" height="18" rx="4" class="rel-label-bg"/>
+    <text x="704" y="584" class="rel-label">1:N</text>
+    <rect x="1024" y="390" width="36" height="18" rx="4" class="rel-label-bg"/>
+    <text x="1028" y="404" class="rel-label">1:N</text>
+    <rect x="1410" y="492" width="36" height="18" rx="4" class="rel-label-bg"/>
+    <text x="1414" y="506" class="rel-label">1:N</text>
+    <rect x="1410" y="1080" width="36" height="18" rx="4" class="rel-label-bg"/>
+    <text x="1414" y="1094" class="rel-label">1:N</text>
+  </g>
+
+  <!-- Cuentas -->
+  <g transform="translate(40 150)">
+    <rect width="305" height="175" rx="10" class="card"/>
+    <path d="M0 10 Q0 0 10 0 H295 Q305 0 305 10 V42 H0 Z" class="card-head"/>
+    <text x="16" y="27" class="card-title">users</text>
+    <text x="16" y="66" class="field"><tspan class="key">PK</tspan> id</text>
+    <text x="16" y="88" class="field">full_name · email · password_hash</text>
+    <text x="16" y="110" class="field">role · created_at · updated_at</text>
+    <text x="16" y="148" class="legend">Identidad y acceso</text>
+  </g>
+  <g transform="translate(40 395)">
+    <rect width="305" height="105" rx="10" class="card"/>
+    <path d="M0 10 Q0 0 10 0 H295 Q305 0 305 10 V42 H0 Z" class="card-head"/>
+    <text x="16" y="27" class="card-title">students</text>
+    <text x="16" y="67" class="field"><tspan class="key">PK/FK</tspan> user_id → users.id</text>
+    <text x="16" y="88" class="field">student_number (única)</text>
+  </g>
+  <g transform="translate(40 670)">
+    <rect width="305" height="145" rx="10" class="card"/>
+    <path d="M0 10 Q0 0 10 0 H295 Q305 0 305 10 V42 H0 Z" class="card-head"/>
+    <text x="16" y="27" class="card-title">academic_terms</text>
+    <text x="16" y="67" class="field"><tspan class="key">PK</tspan> id</text>
+    <text x="16" y="89" class="field">academic_year · term_code</text>
+    <text x="16" y="111" class="field">display_name · fechas</text>
+    <text x="16" y="132" class="legend">Períodos lectivos</text>
+  </g>
+
+  <!-- Catálogo académico -->
+  <g transform="translate(400 150)">
+    <rect width="390" height="130" rx="10" class="card"/>
+    <path d="M0 10 Q0 0 10 0 H380 Q390 0 390 10 V42 H0 Z" class="card-head"/>
+    <text x="16" y="27" class="card-title">careers</text>
+    <text x="16" y="67" class="field"><tspan class="key">PK</tspan> id</text>
+    <text x="16" y="89" class="field">code · name · institution</text>
+    <text x="16" y="112" class="legend">Carreras disponibles</text>
+  </g>
+  <g transform="translate(400 350)">
+    <rect width="390" height="160" rx="10" class="card"/>
+    <path d="M0 10 Q0 0 10 0 H380 Q390 0 390 10 V42 H0 Z" class="card-head"/>
+    <text x="16" y="27" class="card-title">grade_scales</text>
+    <text x="16" y="67" class="field"><tspan class="key">PK</tspan> id</text>
+    <text x="16" y="89" class="field">name · source_description · source_url</text>
+    <text x="16" y="111" class="field">verified_at</text>
+    <text x="16" y="139" class="legend">Escala validada para el cálculo</text>
+  </g>
+  <g transform="translate(400 600)">
+    <rect width="390" height="220" rx="10" class="card"/>
+    <path d="M0 10 Q0 0 10 0 H380 Q390 0 390 10 V42 H0 Z" class="card-head"/>
+    <text x="16" y="27" class="card-title">curriculum_versions</text>
+    <text x="16" y="67" class="field"><tspan class="key">PK</tspan> id · <tspan class="key">FK</tspan> career_id</text>
+    <text x="16" y="89" class="field"><tspan class="key">FK</tspan> grading_scale_id</text>
+    <text x="16" y="111" class="field">version_code · name · vigencia</text>
+    <text x="16" y="133" class="field">fuente · verified_at · is_published</text>
+    <text x="16" y="168" class="legend">Cada cambio curricular crea una versión</text>
+    <text x="16" y="190" class="legend">nueva; las versiones publicadas se conservan.</text>
+  </g>
+  <g transform="translate(400 900)">
+    <rect width="390" height="160" rx="10" class="card"/>
+    <path d="M0 10 Q0 0 10 0 H380 Q390 0 390 10 V42 H0 Z" class="card-head"/>
+    <text x="16" y="27" class="card-title">grade_scale_entries</text>
+    <text x="16" y="67" class="field"><tspan class="key">PK</tspan> id · <tspan class="key">FK</tspan> grade_scale_id</text>
+    <text x="16" y="89" class="field">grade_label · minimum_score</text>
+    <text x="16" y="111" class="field">maximum_score · quality_points</text>
+    <text x="16" y="139" class="legend">Conversión de nota a puntos</text>
+  </g>
+
+  <!-- Asignaturas y prerrequisitos -->
+  <g transform="translate(835 150)">
+    <rect width="360" height="220" rx="10" class="card"/>
+    <path d="M0 10 Q0 0 10 0 H350 Q360 0 360 10 V42 H0 Z" class="card-head"/>
+    <text x="16" y="27" class="card-title">curriculum_courses</text>
+    <text x="16" y="67" class="field"><tspan class="key">PK</tspan> id · <tspan class="key">FK</tspan> curriculum_version_id</text>
+    <text x="16" y="89" class="field">code · name · suggested_semester</text>
+    <text x="16" y="111" class="field">credits · theoretical_hours</text>
+    <text x="16" y="133" class="field">practical_hours · course_type</text>
+    <text x="16" y="170" class="legend">La asignatura pertenece a una versión</text>
+    <text x="16" y="192" class="legend">específica del plan.</text>
+  </g>
+  <g transform="translate(835 455)">
+    <rect width="360" height="145" rx="10" class="card"/>
+    <path d="M0 10 Q0 0 10 0 H350 Q360 0 360 10 V42 H0 Z" class="card-head"/>
+    <text x="16" y="27" class="card-title">prerequisite_groups</text>
+    <text x="16" y="67" class="field"><tspan class="key">PK</tspan> id · <tspan class="key">FK</tspan> target_course_id</text>
+    <text x="16" y="89" class="field"><tspan class="key">FK</tspan> curriculum_version_id</text>
+    <text x="16" y="121" class="legend">Cada grupo es una condición necesaria</text>
+  </g>
+  <g transform="translate(835 700)">
+    <rect width="360" height="145" rx="10" class="card"/>
+    <path d="M0 10 Q0 0 10 0 H350 Q360 0 360 10 V42 H0 Z" class="card-head"/>
+    <text x="16" y="27" class="card-title">prerequisite_options</text>
+    <text x="16" y="67" class="field"><tspan class="key">PK/FK</tspan> prerequisite_group_id</text>
+    <text x="16" y="89" class="field"><tspan class="key">FK</tspan> prerequisite_course_id</text>
+    <text x="16" y="121" class="legend">Dentro del grupo, las opciones son OR</text>
+  </g>
+
+  <!-- Historial y planificación -->
+  <g transform="translate(1240 260)">
+    <rect width="320" height="180" rx="10" class="card"/>
+    <path d="M0 10 Q0 0 10 0 H310 Q320 0 320 10 V42 H0 Z" class="card-head"/>
+    <text x="16" y="27" class="card-title">student_curricula</text>
+    <text x="16" y="67" class="field"><tspan class="key">PK</tspan> id</text>
+    <text x="16" y="89" class="field"><tspan class="key">FK</tspan> student_user_id</text>
+    <text x="16" y="111" class="field"><tspan class="key">FK</tspan> career_id · curriculum_version_id</text>
+    <text x="16" y="133" class="field">started_on · ended_on</text>
+    <text x="16" y="160" class="legend">Vincula al estudiante con su plan</text>
+  </g>
+  <g transform="translate(1240 570)">
+    <rect width="320" height="250" rx="10" class="card"/>
+    <path d="M0 10 Q0 0 10 0 H310 Q320 0 320 10 V42 H0 Z" class="card-head"/>
+    <text x="16" y="27" class="card-title">student_course_attempts</text>
+    <text x="16" y="67" class="field"><tspan class="key">PK</tspan> id</text>
+    <text x="16" y="89" class="field"><tspan class="key">FK</tspan> student_curriculum_id</text>
+    <text x="16" y="111" class="field"><tspan class="key">FK</tspan> curriculum_course_id</text>
+    <text x="16" y="133" class="field"><tspan class="key">FK</tspan> academic_term_id</text>
+    <text x="16" y="155" class="field">attempt_number · status · grades</text>
+    <text x="16" y="177" class="field">started_on · completed_on · source</text>
+    <text x="16" y="211" class="legend">Guarda intentos sucesivos sin borrar</text>
+    <text x="16" y="232" class="legend">el historial anterior.</text>
+  </g>
+  <g transform="translate(1240 900)">
+    <rect width="320" height="175" rx="10" class="card"/>
+    <path d="M0 10 Q0 0 10 0 H310 Q320 0 320 10 V42 H0 Z" class="card-head"/>
+    <text x="16" y="27" class="card-title">study_plans</text>
+    <text x="16" y="67" class="field"><tspan class="key">PK</tspan> id · <tspan class="key">FK</tspan> student_curriculum_id</text>
+    <text x="16" y="89" class="field"><tspan class="key">FK</tspan> academic_term_id</text>
+    <text x="16" y="111" class="field">name · status</text>
+    <text x="16" y="145" class="legend">Propuesta personal para un período</text>
+  </g>
+  <g transform="translate(1240 1120)">
+    <rect width="320" height="130" rx="10" class="card"/>
+    <path d="M0 10 Q0 0 10 0 H310 Q320 0 320 10 V42 H0 Z" class="card-head"/>
+    <text x="16" y="27" class="card-title">study_plan_courses</text>
+    <text x="16" y="67" class="field"><tspan class="key">PK/FK</tspan> study_plan_id</text>
+    <text x="16" y="89" class="field"><tspan class="key">FK</tspan> curriculum_course_id · position</text>
+    <text x="16" y="113" class="legend">Materias elegidas en la propuesta</text>
+  </g>
+
+  <!-- Resumen y leyenda -->
+  <rect x="40" y="895" width="305" height="175" rx="10" fill="#edf5ff" stroke="#bfd3ea"/>
+  <text x="58" y="925" class="note note-strong">Ideas clave</text>
+  <text x="58" y="952" class="note">• Catálogo separado del historial.</text>
+  <text x="58" y="976" class="note">• Los intentos repetidos se conservan.</text>
+  <text x="58" y="1000" class="note">• El plan puede versionarse por carrera.</text>
+  <text x="58" y="1024" class="note">• La carga futura es una propuesta,</text>
+  <text x="72" y="1046" class="note">no una inscripción oficial.</text>
+
+  <text x="40" y="1110" class="legend"><tspan class="key">PK</tspan> clave primaria</text>
+  <text x="205" y="1110" class="legend"><tspan class="key">FK</tspan> clave foránea</text>
+  <text x="40" y="1140" class="legend">Relaciones 1:N: un registro padre puede relacionarse con varios registros hijos.</text>
+  <text x="40" y="1170" class="note note-strong">Pendiente de validar en Fase 0:</text>
+  <text x="40" y="1195" class="note">fórmula del índice, escala oficial y reglas académicas de prerrequisitos.</text>
+  <text x="40" y="1250" class="legend">Vista conceptual del archivo database/schema.sql · Los atributos se simplificaron para facilitar la lectura.</text>
+</svg>

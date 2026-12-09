@@ -104,12 +104,12 @@ La guía detallada refina esta hoja de ruta para separar mejor los entregables. 
 
 ### Fase 0 — Descubrimiento y validación de reglas
 
-- Confirmar población inicial, alcance del MVP y si se admitirá registro abierto o solo acceso controlado.
-- Obtener y cotejar el plan vigente de Licenciatura en Informática, los créditos, prerrequisitos y reglas de aprobación con fuentes oficiales de la UASD.
-- Documentar la fórmula del índice, escala, precisión y casos especiales mediante ejemplos calculados manualmente y revisados.
-- Decidir cómo se representan carreras, versiones del plan, períodos, intentos, optativas y excepciones de prerrequisitos.
+- Alcance inicial confirmado: pruebas locales con información ficticia; no publicar ni abrir registro durante el desarrollo.
+- El plan 200820 se transcribió a `database/catalogo-plan-200820.json`; quedan referencias de prerrequisitos marcadas para verificación antes de activar elegibilidad.
+- La fórmula y escala del índice se aplazaron hasta la fase de implementación del cálculo.
+- Carreras, versiones, intentos, optativas y reglas AND/OR/correquisito tienen un modelo inicial documentado; falta confirmar la asignación de fechas a períodos académicos.
 
-**Salida:** reglas académicas documentadas y aprobadas como base de pruebas; catálogo inicial con fuente y fecha de validación.
+**Salida:** reglas académicas documentadas; catálogo inicial con fuente y fecha; referencias dudosas y período académico pendientes de verificación.
 
 ### Fase 1 — Especificación del MVP y arquitectura
 

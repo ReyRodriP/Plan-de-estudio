@@ -218,9 +218,9 @@ No todo lo que aparece aquí debe implementarse. La idea es tener el mapa comple
 
 ## 10. Preguntas para cerrar el alcance
 
-1. ¿El registro será abierto o solo para estudiantes de la UASD?
+1. **Resuelto:** las pruebas iniciales serán locales y usarán información ficticia; no habrá publicación ni registro público durante el desarrollo.
 2. ¿Se verificará la matrícula contra alguna fuente oficial?
-3. ¿El MVP incluye oferta real, horarios y secciones, o solo el pensum?
+3. **Resuelto para el MVP:** se planifica con el pensum, no con oferta real, horarios ni secciones.
 4. ¿Se permite importar historial desde un archivo? ¿Qué formato tienen los datos que puede conseguir un estudiante?
 5. ¿Se admiten varias carreras o doble titulación desde el inicio?
 6. ¿Quién puede editar el catálogo y cómo se audita?

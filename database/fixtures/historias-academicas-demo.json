@@ -1,0 +1,165 @@
+{
+  "notice": "All data is fictional and intended only for local development and tests.",
+  "curriculumVersion": "200820",
+  "academicTerms": [
+    {
+      "year": 2024,
+      "code": "first_semester",
+      "displayName": "Primer semestre 2024",
+      "startsOn": "2024-01-01",
+      "endsOn": "2024-05-31",
+      "datesAreApproximate": true
+    },
+    {
+      "year": 2024,
+      "code": "summer",
+      "displayName": "Verano 2024",
+      "startsOn": "2024-06-01",
+      "endsOn": "2024-08-15",
+      "datesAreApproximate": true
+    },
+    {
+      "year": 2024,
+      "code": "second_semester",
+      "displayName": "Segundo semestre 2024",
+      "startsOn": "2024-08-16",
+      "endsOn": "2024-12-31",
+      "datesAreApproximate": true
+    },
+    {
+      "year": 2025,
+      "code": "first_semester",
+      "displayName": "Primer semestre 2025",
+      "startsOn": "2025-01-01",
+      "endsOn": "2025-05-31",
+      "datesAreApproximate": true
+    }
+  ],
+  "students": [
+    {
+      "id": "demo-student-progress",
+      "fullName": "Estudiante Demo Progreso",
+      "studentNumber": "DEMO-0001",
+      "careerCode": "P-INFO",
+      "curriculumVersion": "200820",
+      "attempts": [
+        {
+          "courseCode": "INF-2060",
+          "attemptNumber": 1,
+          "academicTerm": "2024-first_semester",
+          "startedOn": "2024-02-05",
+          "completedOn": "2024-05-20",
+          "status": "passed",
+          "numericGrade": 82
+        },
+        {
+          "courseCode": "INF-2070",
+          "attemptNumber": 1,
+          "academicTerm": "2024-first_semester",
+          "startedOn": "2024-02-05",
+          "completedOn": "2024-05-20",
+          "status": "passed",
+          "numericGrade": 88
+        },
+        {
+          "courseCode": "INF-5100",
+          "attemptNumber": 1,
+          "academicTerm": "2024-summer",
+          "startedOn": "2024-06-10",
+          "completedOn": "2024-08-10",
+          "status": "failed",
+          "numericGrade": 55
+        },
+        {
+          "courseCode": "INF-5100",
+          "attemptNumber": 2,
+          "academicTerm": "2024-second_semester",
+          "startedOn": "2024-09-02",
+          "completedOn": "2024-12-10",
+          "status": "passed",
+          "numericGrade": 82
+        },
+        {
+          "courseCode": "INF-5110",
+          "attemptNumber": 1,
+          "academicTerm": "2024-second_semester",
+          "startedOn": "2024-09-02",
+          "completedOn": "2024-12-10",
+          "status": "passed",
+          "numericGrade": 90
+        },
+        {
+          "courseCode": "INF-5120",
+          "attemptNumber": 1,
+          "academicTerm": "2025-first_semester",
+          "startedOn": "2025-02-03",
+          "completedOn": null,
+          "status": "in_progress",
+          "numericGrade": null
+        }
+      ],
+      "expectedProgress": {
+        "completedCourses": ["INF-2060", "INF-2070", "INF-5100", "INF-5110"],
+        "inProgressCourses": ["INF-5120"],
+        "attemptsForINF5100": 2,
+        "failedAttemptsDoNotEraseLaterPass": true
+      }
+    },
+    {
+      "id": "demo-student-withdrawal",
+      "fullName": "Estudiante Demo Retiro",
+      "studentNumber": "DEMO-0002",
+      "careerCode": "P-INFO",
+      "curriculumVersion": "200820",
+      "attempts": [
+        {
+          "courseCode": "INF-2060",
+          "attemptNumber": 1,
+          "academicTerm": "2024-first_semester",
+          "startedOn": "2024-02-05",
+          "completedOn": "2024-05-20",
+          "status": "passed",
+          "numericGrade": 84
+        },
+        {
+          "courseCode": "INF-2080",
+          "attemptNumber": 1,
+          "academicTerm": "2024-first_semester",
+          "startedOn": "2024-02-05",
+          "completedOn": "2024-05-01",
+          "status": "withdrawn",
+          "numericGrade": null,
+          "notes": "Cancelled by the student; keep the history."
+        },
+        {
+          "courseCode": "INF-2080",
+          "attemptNumber": 2,
+          "academicTerm": "2024-second_semester",
+          "startedOn": "2024-09-02",
+          "completedOn": "2024-12-10",
+          "status": "passed",
+          "numericGrade": 78
+        }
+      ],
+      "expectedProgress": {
+        "completedCourses": ["INF-2080"],
+        "withdrawnAttemptsForINF2080": 1,
+        "withdrawnAttemptDoesNotEraseLaterPass": true
+      }
+    }
+  ],
+  "eligibilityExamples": [
+    {
+      "studentId": "demo-student-progress",
+      "courseCode": "INF-5140",
+      "expected": "blocked",
+      "reason": "INF-5120 and INF-5130 are required and no passed attempt exists for both."
+    },
+    {
+      "studentId": "demo-student-progress",
+      "courseCode": "INF-2080",
+      "expected": "eligible",
+      "reason": "No prerequisite is listed for this course in the plan."
+    }
+  ]
+}

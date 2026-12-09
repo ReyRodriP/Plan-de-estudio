@@ -1,0 +1,1905 @@
+{
+  "career": {
+    "code": "P-INFO",
+    "sourceIdentifier": "40601 - INFO",
+    "name": "Licenciatura en Informatica",
+    "institution": "Universidad Autonoma de Santo Domingo"
+  },
+  "curriculum": {
+    "versionCode": "200820",
+    "name": "Plan de estudios 200820",
+    "isCurrentByProjectDecision": true,
+    "creditsTotal": 186,
+    "source": {
+      "description": "Plan de Estudio Lic. Informatica de la Universidad Autonoma de Santo Domingo.pdf",
+      "url": "https://app.uasd.edu.do/PensumGrado/?periodoV=999999&programa=P-INFO&plan=200820&nivel=GR",
+      "pages": 6,
+      "verifiedAt": "2026-12-08"
+    },
+    "notation": {
+      "andSeparator": ",",
+      "orSeparator": "/",
+      "corequisiteNotation": "Parentheses around a prerequisite code identify a corequisite."
+    },
+    "totalsFromSource": {
+      "theoreticalHours": 135,
+      "practicalHours": 64,
+      "credits": 186
+    }
+  },
+  "courses": [
+    {
+      "code": "BIO-0140",
+      "name": "Biologia Basica",
+      "semester": 1,
+      "theoreticalHours": 2,
+      "practicalHours": 2,
+      "credits": 3,
+      "type": "required",
+      "prerequisiteExpression": null,
+      "equivalentCodes": [
+        "BIO0110",
+        "BIO0130",
+        "BIO2100"
+      ],
+      "sourcePage": 1,
+      "prerequisiteGroups": []
+    },
+    {
+      "code": "DOP-1000",
+      "name": "Orientacion Institucional",
+      "semester": 1,
+      "theoreticalHours": 1,
+      "practicalHours": 0,
+      "credits": 1,
+      "type": "required",
+      "prerequisiteExpression": null,
+      "equivalentCodes": [
+        "DOP0100",
+        "OSI0310",
+        "OSI1000",
+        "PED3110",
+        "TEG3110"
+      ],
+      "sourcePage": 1,
+      "prerequisiteGroups": []
+    },
+    {
+      "code": "HIS-0110",
+      "name": "Fund de Hist Social Dominicana",
+      "semester": 1,
+      "theoreticalHours": 3,
+      "practicalHours": 0,
+      "credits": 3,
+      "type": "required",
+      "prerequisiteExpression": null,
+      "equivalentCodes": [
+        "HIS1100"
+      ],
+      "sourcePage": 1,
+      "prerequisiteGroups": []
+    },
+    {
+      "code": "INF-2060",
+      "name": "Computacion Esencial",
+      "semester": 1,
+      "theoreticalHours": 4,
+      "practicalHours": 0,
+      "credits": 4,
+      "type": "required",
+      "prerequisiteExpression": "INF2070 / (INF2070)",
+      "equivalentCodes": [
+        "INF1020"
+      ],
+      "sourcePage": 1,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-2070",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "INF-2070",
+            "relationType": "corequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-2070",
+      "name": "Lab de Computacion Esencial",
+      "semester": 1,
+      "theoreticalHours": 0,
+      "practicalHours": 2,
+      "credits": 1,
+      "type": "required",
+      "prerequisiteExpression": "INF2060 / (INF2060)",
+      "equivalentCodes": [
+        "INF1020"
+      ],
+      "sourcePage": 1,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-2060",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "INF-2060",
+            "relationType": "corequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "LET-0110",
+      "name": "Lengua Espanola Basica I",
+      "semester": 1,
+      "theoreticalHours": 3,
+      "practicalHours": 1,
+      "credits": 3,
+      "type": "required",
+      "prerequisiteExpression": null,
+      "equivalentCodes": [
+        "LET0130",
+        "LET0150"
+      ],
+      "sourcePage": 1,
+      "prerequisiteGroups": []
+    },
+    {
+      "code": "SOC-0100",
+      "name": "Introd A Las Ciencias Sociales",
+      "semester": 1,
+      "theoreticalHours": 3,
+      "practicalHours": 0,
+      "credits": 3,
+      "type": "required",
+      "prerequisiteExpression": null,
+      "equivalentCodes": [
+        "ICS0110",
+        "SOC0120"
+      ],
+      "sourcePage": 1,
+      "prerequisiteGroups": []
+    },
+    {
+      "code": "EFS-0120",
+      "name": "Educacion Fisica",
+      "semester": 2,
+      "theoreticalHours": 1,
+      "practicalHours": 2,
+      "credits": 2,
+      "type": "required",
+      "prerequisiteExpression": null,
+      "equivalentCodes": [
+        "EFI0120",
+        "EFS0110"
+      ],
+      "sourcePage": 1,
+      "prerequisiteGroups": []
+    },
+    {
+      "code": "IDI-0280",
+      "name": "Ingles Elemental",
+      "semester": 2,
+      "theoreticalHours": 5,
+      "practicalHours": 0,
+      "credits": 5,
+      "type": "required",
+      "prerequisiteExpression": null,
+      "equivalentCodes": [
+        "IDI0230"
+      ],
+      "sourcePage": 1,
+      "prerequisiteGroups": []
+    },
+    {
+      "code": "INF-5100",
+      "name": "Introduccion a la Programacion",
+      "semester": 2,
+      "theoreticalHours": 4,
+      "practicalHours": 0,
+      "credits": 4,
+      "type": "required",
+      "prerequisiteExpression": "INF5110 / (INF5110), INF2060, INF2070",
+      "equivalentCodes": [
+        "INF4110"
+      ],
+      "sourcePage": 1,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-5110",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "INF-5110",
+            "relationType": "corequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "INF-2060",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "INF-2070",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-5110",
+      "name": "Lab de Int a la Programacion",
+      "semester": 2,
+      "theoreticalHours": 0,
+      "practicalHours": 2,
+      "credits": 1,
+      "type": "required",
+      "prerequisiteExpression": "INF5100 / (INF5100), INF2060, INF2070",
+      "equivalentCodes": [
+        "INF4110"
+      ],
+      "sourcePage": 1,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-5100",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "INF-5100",
+            "relationType": "corequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "INF-2060",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "INF-2070",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "LET-0120",
+      "name": "Lengua Espanola Basica II",
+      "semester": 2,
+      "theoreticalHours": 3,
+      "practicalHours": 1,
+      "credits": 3,
+      "type": "required",
+      "prerequisiteExpression": "LET0110 / LET0130 / LET0150",
+      "equivalentCodes": [
+        "LET0130",
+        "LET0160"
+      ],
+      "sourcePage": 1,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "LET-0110",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "LET0130",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "LET0150",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "MAT-0140",
+      "name": "Matematica Basica",
+      "semester": 2,
+      "theoreticalHours": 4,
+      "practicalHours": 0,
+      "credits": 4,
+      "type": "required",
+      "prerequisiteExpression": null,
+      "equivalentCodes": [
+        "MAT0120",
+        "MAT0130",
+        "MAT0840"
+      ],
+      "sourcePage": 2,
+      "prerequisiteGroups": []
+    },
+    {
+      "code": "FIL-0110",
+      "name": "Int a la Filosofia",
+      "semester": 3,
+      "theoreticalHours": 3,
+      "practicalHours": 0,
+      "credits": 3,
+      "type": "required",
+      "prerequisiteExpression": null,
+      "equivalentCodes": [],
+      "sourcePage": 2,
+      "prerequisiteGroups": []
+    },
+    {
+      "code": "FIS-0140",
+      "name": "Fisica Basica",
+      "semester": 3,
+      "theoreticalHours": 3,
+      "practicalHours": 3,
+      "credits": 4,
+      "type": "required",
+      "prerequisiteExpression": null,
+      "equivalentCodes": [
+        "FIS0120",
+        "FIS0130",
+        "FIS0180",
+        "FIS0310",
+        "FIS0510",
+        "FIS1510",
+        "FIS1520"
+      ],
+      "sourcePage": 2,
+      "prerequisiteGroups": []
+    },
+    {
+      "code": "IDI-0130",
+      "name": "Ingles Tecnico",
+      "semester": 3,
+      "theoreticalHours": 4,
+      "practicalHours": 0,
+      "credits": 4,
+      "type": "required",
+      "prerequisiteExpression": "IDI0230 / IDI0210 / IDI0280",
+      "equivalentCodes": [],
+      "sourcePage": 2,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "IDI0230",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "IDI0210",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "IDI-0280",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-5120",
+      "name": "Lenguaje de Programacion I",
+      "semester": 3,
+      "theoreticalHours": 4,
+      "practicalHours": 0,
+      "credits": 4,
+      "type": "required",
+      "prerequisiteExpression": "INF5130 / (INF5130), INF5100, INF5110",
+      "equivalentCodes": [],
+      "sourcePage": 2,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-5130",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "INF-5130",
+            "relationType": "corequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "INF-5100",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "INF-5110",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-5130",
+      "name": "Lab de Lenguaje de Programac I",
+      "semester": 3,
+      "theoreticalHours": 0,
+      "practicalHours": 2,
+      "credits": 1,
+      "type": "required",
+      "prerequisiteExpression": "INF5120 / (INF5120), INF5100, INF5110",
+      "equivalentCodes": [],
+      "sourcePage": 2,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-5120",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "INF-5120",
+            "relationType": "corequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "INF-5100",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "INF-5110",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "MAT-2330",
+      "name": "Analisis Lineal Y Matricial",
+      "semester": 3,
+      "theoreticalHours": 4,
+      "practicalHours": 2,
+      "credits": 5,
+      "type": "required",
+      "prerequisiteExpression": "MAT0140 / MAT0120",
+      "equivalentCodes": [
+        "MAT2300",
+        "MAT2860"
+      ],
+      "sourcePage": 2,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "MAT-0140",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "MAT0120",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "QUI-0140",
+      "name": "Quimica Basica",
+      "semester": 3,
+      "theoreticalHours": 2,
+      "practicalHours": 3,
+      "credits": 3,
+      "type": "required",
+      "prerequisiteExpression": null,
+      "equivalentCodes": [
+        "QUI0110",
+        "QUI0120",
+        "QUI1020"
+      ],
+      "sourcePage": 2,
+      "prerequisiteGroups": []
+    },
+    {
+      "code": "FIS-1150",
+      "name": "Fisica para Informatica",
+      "semester": 4,
+      "theoreticalHours": 3,
+      "practicalHours": 0,
+      "credits": 3,
+      "type": "required",
+      "prerequisiteExpression": "FIS1160 / (FIS1160), FIS0140 / FIS0180, FIS0200",
+      "equivalentCodes": [],
+      "sourcePage": 2,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "FIS-1160",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "FIS-1160",
+            "relationType": "corequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "FIS-0140",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "FIS0180",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "FIS0200",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "FIS-1160",
+      "name": "Lab de Fisica para Informatica",
+      "semester": 4,
+      "theoreticalHours": 0,
+      "practicalHours": 2,
+      "credits": 1,
+      "type": "required",
+      "prerequisiteExpression": "FIS0140 / FIS0180, FIS0200, FIS1150 / (FIS1150)",
+      "equivalentCodes": [],
+      "sourcePage": 2,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "FIS-0140",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "FIS0180",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "FIS0200",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "FIS-1150",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "FIS-1150",
+            "relationType": "corequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-5140",
+      "name": "Lenguaje de Programacion II",
+      "semester": 4,
+      "theoreticalHours": 4,
+      "practicalHours": 0,
+      "credits": 4,
+      "type": "required",
+      "prerequisiteExpression": "INF5150 / (INF5150), INF5120, INF5130",
+      "equivalentCodes": [],
+      "sourcePage": 2,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-5150",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "INF-5150",
+            "relationType": "corequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "INF-5120",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "INF-5130",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-5150",
+      "name": "Lab de Lenguaje de Program II",
+      "semester": 4,
+      "theoreticalHours": 0,
+      "practicalHours": 2,
+      "credits": 1,
+      "type": "required",
+      "prerequisiteExpression": "INF5140 / (INF5140), INF5120, INF5130",
+      "equivalentCodes": [],
+      "sourcePage": 2,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-5140",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "INF-5140",
+            "relationType": "corequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "INF-5120",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "INF-5130",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-5260",
+      "name": "Estructura De Datos",
+      "semester": 4,
+      "theoreticalHours": 2,
+      "practicalHours": 2,
+      "credits": 3,
+      "type": "required",
+      "prerequisiteExpression": "INF5120",
+      "equivalentCodes": [],
+      "sourcePage": 2,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-5120",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "MAT-3560",
+      "name": "Calculo I",
+      "semester": 4,
+      "theoreticalHours": 4,
+      "practicalHours": 2,
+      "credits": 5,
+      "type": "required",
+      "prerequisiteExpression": "MAT2330 / MAT2300 / MAT2860",
+      "equivalentCodes": [
+        "MAT2500",
+        "MAT2510"
+      ],
+      "sourcePage": 3,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "MAT-2330",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "MAT2300",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "MAT2860",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "EST-2110",
+      "name": "Estadistica Basica",
+      "semester": 5,
+      "theoreticalHours": 4,
+      "practicalHours": 2,
+      "credits": 5,
+      "type": "required",
+      "prerequisiteExpression": "MAT0140 / MAT0120",
+      "equivalentCodes": [],
+      "sourcePage": 3,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "MAT-0140",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "MAT0120",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-2080",
+      "name": "Organiz y Arq del Computador",
+      "semester": 5,
+      "theoreticalHours": 4,
+      "practicalHours": 0,
+      "credits": 4,
+      "type": "required",
+      "prerequisiteExpression": "INF2060 / INF1020",
+      "equivalentCodes": [],
+      "sourcePage": 3,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-2060",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "INF1020",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-5160",
+      "name": "Lenguaje de Programacion III",
+      "semester": 5,
+      "theoreticalHours": 4,
+      "practicalHours": 0,
+      "credits": 4,
+      "type": "required",
+      "prerequisiteExpression": "INF5170 / (INF5170), INF5140, INF5150",
+      "equivalentCodes": [],
+      "sourcePage": 3,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-5170",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "INF-5170",
+            "relationType": "corequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "INF-5140",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "INF-5150",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-5170",
+      "name": "Lab Lenguaje de Program III",
+      "semester": 5,
+      "theoreticalHours": 0,
+      "practicalHours": 2,
+      "credits": 1,
+      "type": "required",
+      "prerequisiteExpression": "INF5160 / (INF5160), INF5140, INF5150",
+      "equivalentCodes": [],
+      "sourcePage": 3,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-5160",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "INF-5160",
+            "relationType": "corequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "INF-5140",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "INF-5150",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "MAT-3570",
+      "name": "Calculo II",
+      "semester": 5,
+      "theoreticalHours": 4,
+      "practicalHours": 2,
+      "credits": 5,
+      "type": "required",
+      "prerequisiteExpression": "MAT3560 / MAT2510",
+      "equivalentCodes": [
+        "MAT3500"
+      ],
+      "sourcePage": 3,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "MAT-3560",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "MAT2510",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "CON-1190",
+      "name": "Contabilidad General I",
+      "semester": 6,
+      "theoreticalHours": 4,
+      "practicalHours": 2,
+      "credits": 5,
+      "type": "required",
+      "prerequisiteExpression": "MAT0140 / MAT0110 / MAT0120 / MAT0840 / MAT0130 / MAT1200",
+      "equivalentCodes": [
+        "CON1110",
+        "CON1130",
+        "CON1150",
+        "CON4230"
+      ],
+      "sourcePage": 3,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "MAT-0140",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "MAT0110",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "MAT0120",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "MAT0840",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "MAT0130",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "MAT1200",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-3220",
+      "name": "Algoritmos Computacionales",
+      "semester": 6,
+      "theoreticalHours": 4,
+      "practicalHours": 2,
+      "credits": 5,
+      "type": "required",
+      "prerequisiteExpression": "INF5120, MAT3570 / MAT3500 / INF2120",
+      "equivalentCodes": [],
+      "sourcePage": 3,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-5120",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "MAT-3570",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "MAT3500",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "INF2120",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-3240",
+      "name": "Sistemas Operativos",
+      "semester": 6,
+      "theoreticalHours": 3,
+      "practicalHours": 2,
+      "credits": 4,
+      "type": "required",
+      "prerequisiteExpression": "INF2080",
+      "equivalentCodes": [],
+      "sourcePage": 3,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-2080",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-4200",
+      "name": "Base de Datos I",
+      "semester": 6,
+      "theoreticalHours": 4,
+      "practicalHours": 2,
+      "credits": 5,
+      "type": "required",
+      "prerequisiteExpression": "INF5140",
+      "equivalentCodes": [
+        "INF4240"
+      ],
+      "sourcePage": 3,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-5140",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "BIO-2400",
+      "name": "Bioetica",
+      "semester": 7,
+      "theoreticalHours": 2,
+      "practicalHours": 0,
+      "credits": 2,
+      "type": "required",
+      "prerequisiteExpression": "FIL0110, BIO0140 / BIO0170, BIO0180 / BIO0110, QUI0140 / QUI0110",
+      "equivalentCodes": [],
+      "sourcePage": 3,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "FIL-0110",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "BIO-0140",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "BIO0170",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "BIO0180",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "BIO0110",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "QUI-0140",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "QUI0110",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-3290",
+      "name": "Analisis y Diseno de Sistema",
+      "semester": 7,
+      "theoreticalHours": 3,
+      "practicalHours": 2,
+      "credits": 5,
+      "type": "required",
+      "prerequisiteExpression": "INF4200",
+      "equivalentCodes": [
+        "INF3230"
+      ],
+      "sourcePage": 3,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-4200",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-5200",
+      "name": "Base de Datos II",
+      "semester": 7,
+      "theoreticalHours": 4,
+      "practicalHours": 2,
+      "credits": 5,
+      "type": "required",
+      "prerequisiteExpression": "INF4200 / INF4240",
+      "equivalentCodes": [],
+      "sourcePage": 4,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-4200",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "INF4240",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "MAT-1430",
+      "name": "Matematica Financiera",
+      "semester": 7,
+      "theoreticalHours": 4,
+      "practicalHours": 2,
+      "credits": 5,
+      "type": "required",
+      "prerequisiteExpression": "MAT0140",
+      "equivalentCodes": [
+        "MAT1410",
+        "MAT1420"
+      ],
+      "sourcePage": 4,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "MAT-0140",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "MAT-3920",
+      "name": "Matematica Discr para Computac",
+      "semester": 7,
+      "theoreticalHours": 3,
+      "practicalHours": 2,
+      "credits": 4,
+      "type": "required",
+      "prerequisiteExpression": "MAT0140",
+      "equivalentCodes": [],
+      "sourcePage": 4,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "MAT-0140",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-4250",
+      "name": "Teleproceso",
+      "semester": 8,
+      "theoreticalHours": 3,
+      "practicalHours": 2,
+      "credits": 4,
+      "type": "required",
+      "prerequisiteExpression": "INF3240, INF4260 / (INF4260)",
+      "equivalentCodes": [],
+      "sourcePage": 4,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-3240",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "INF-4260",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "INF-4260",
+            "relationType": "corequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-4260",
+      "name": "Redes De Proc De Datos",
+      "semester": 8,
+      "theoreticalHours": 3,
+      "practicalHours": 2,
+      "credits": 4,
+      "type": "required",
+      "prerequisiteExpression": "INF3240, INF3220",
+      "equivalentCodes": [],
+      "sourcePage": 4,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-3240",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "INF-3220",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-5220",
+      "name": "Ingenieria de Software I",
+      "semester": 8,
+      "theoreticalHours": 3,
+      "practicalHours": 2,
+      "credits": 4,
+      "type": "required",
+      "prerequisiteExpression": "INF3240, INF5200",
+      "equivalentCodes": [],
+      "sourcePage": 4,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-3240",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "INF-5200",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "MAT-3940",
+      "name": "Investigacion de Operaciones",
+      "semester": 8,
+      "theoreticalHours": 4,
+      "practicalHours": 2,
+      "credits": 5,
+      "type": "required",
+      "prerequisiteExpression": "MAT3570 / MAT3500",
+      "equivalentCodes": [
+        "MAT3470"
+      ],
+      "sourcePage": 4,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "MAT-3570",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "MAT3500",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-5230",
+      "name": "Auditoria de Sist Informaticos",
+      "semester": 9,
+      "theoreticalHours": 3,
+      "practicalHours": 2,
+      "credits": 4,
+      "type": "required",
+      "prerequisiteExpression": "INF3240, INF3290, INF4260",
+      "equivalentCodes": [],
+      "sourcePage": 4,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-3240",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "INF-3290",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "INF-4260",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-5240",
+      "name": "Adm de Centros de Computos",
+      "semester": 9,
+      "theoreticalHours": 3,
+      "practicalHours": 2,
+      "credits": 4,
+      "type": "required",
+      "prerequisiteExpression": "INF4260, INF3240",
+      "equivalentCodes": [],
+      "sourcePage": 4,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-4260",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "INF-3240",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-5250",
+      "name": "Ingenieria de Software II",
+      "semester": 9,
+      "theoreticalHours": 3,
+      "practicalHours": 2,
+      "credits": 4,
+      "type": "required",
+      "prerequisiteExpression": "INF5220",
+      "equivalentCodes": [],
+      "sourcePage": 4,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-5220",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-7010",
+      "name": "Tesis de Grado o Curso Equival",
+      "semester": null,
+      "theoreticalHours": 0,
+      "practicalHours": 0,
+      "credits": 8,
+      "type": "thesis",
+      "prerequisiteExpression": null,
+      "equivalentCodes": [],
+      "sourcePage": 5,
+      "prerequisiteGroups": []
+    },
+    {
+      "code": "ADM-1120",
+      "name": "Principios De Administracion",
+      "semester": 7,
+      "theoreticalHours": 3,
+      "practicalHours": 0,
+      "credits": 3,
+      "type": "elective",
+      "electiveSlot": "INF-ZZA0",
+      "prerequisiteExpression": null,
+      "equivalentCodes": [
+        "ADM1130",
+        "ADM1150",
+        "ADM1220",
+        "ADM1230"
+      ],
+      "sourcePage": 5,
+      "prerequisiteGroups": []
+    },
+    {
+      "code": "ECN-1100",
+      "name": "Nociones De Economia",
+      "semester": 7,
+      "theoreticalHours": 3,
+      "practicalHours": 0,
+      "credits": 3,
+      "type": "elective",
+      "electiveSlot": "INF-ZZA0",
+      "prerequisiteExpression": null,
+      "equivalentCodes": [
+        "ECN1110",
+        "ECN1150",
+        "ECN2110"
+      ],
+      "sourcePage": 5,
+      "prerequisiteGroups": []
+    },
+    {
+      "code": "FIL-1240",
+      "name": "Metodologia De La Inv Cientif",
+      "semester": 7,
+      "theoreticalHours": 3,
+      "practicalHours": 0,
+      "credits": 3,
+      "type": "elective",
+      "electiveSlot": "INF-ZZA0",
+      "prerequisiteExpression": "FIL0110",
+      "equivalentCodes": [],
+      "sourcePage": 5,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "FIL-0110",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-5180",
+      "name": "Lenguaje de Programacion IV",
+      "semester": 8,
+      "theoreticalHours": 4,
+      "practicalHours": 0,
+      "credits": 4,
+      "type": "elective",
+      "electiveSlot": "INF-ZZB0",
+      "prerequisiteExpression": "INF5150, INF5190 / (INF5190)",
+      "equivalentCodes": [],
+      "sourcePage": 5,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-5150",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "INF-5190",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "INF-5190",
+            "relationType": "corequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-5190",
+      "name": "Lab de Lenguaje de Prog IV",
+      "semester": 8,
+      "theoreticalHours": 0,
+      "practicalHours": 2,
+      "credits": 1,
+      "type": "elective",
+      "electiveSlot": "INF-ZZB0",
+      "prerequisiteExpression": "INF5180, (INF5180), INF5160, INF5170",
+      "equivalentCodes": [],
+      "sourcePage": 5,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-5180",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "INF-5180",
+            "relationType": "corequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "INF-5160",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "INF-5170",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-5290",
+      "name": "Inteligencia Artificial",
+      "semester": 8,
+      "theoreticalHours": 4,
+      "practicalHours": 2,
+      "credits": 5,
+      "type": "elective",
+      "electiveSlot": "INF-ZZB0",
+      "prerequisiteExpression": "INF3220, INF5140",
+      "equivalentCodes": [],
+      "sourcePage": 5,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-3220",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "INF-5140",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-6100",
+      "name": "Lenguaje Ensamblador",
+      "semester": 8,
+      "theoreticalHours": 4,
+      "practicalHours": 2,
+      "credits": 5,
+      "type": "elective",
+      "electiveSlot": "INF-ZZB0",
+      "prerequisiteExpression": "INF5140",
+      "equivalentCodes": [],
+      "sourcePage": 5,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-5140",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "MAT-3600",
+      "name": "Ecuaciones Diferenciales",
+      "semester": 8,
+      "theoreticalHours": 4,
+      "practicalHours": 2,
+      "credits": 5,
+      "type": "elective",
+      "electiveSlot": "INF-ZZB0",
+      "prerequisiteExpression": "MAT2840 / MAT3500 / MAT3510 / MAT3520 / MAT3570",
+      "equivalentCodes": [
+        "MAT3110",
+        "MAT3610"
+      ],
+      "sourcePage": 5,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "MAT2840",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "MAT3500",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "MAT3510",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "MAT3520",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "MAT-3570",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "MAT-4940",
+      "name": "Metodos Numericos",
+      "semester": 8,
+      "theoreticalHours": 4,
+      "practicalHours": 2,
+      "credits": 5,
+      "type": "elective",
+      "electiveSlot": "INF-ZZB0",
+      "prerequisiteExpression": "INF5120, MAT3570",
+      "equivalentCodes": [],
+      "sourcePage": 5,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-5120",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "MAT-3570",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "ADM-3350",
+      "name": "Sistemas Y Procedimientos O&M",
+      "semester": 9,
+      "theoreticalHours": 3,
+      "practicalHours": 2,
+      "credits": 4,
+      "type": "elective",
+      "electiveSlot": "INF-ZZC0",
+      "prerequisiteExpression": "ADM1120 / ADM1130 / ADM1270 / ADM1170 / ADM1240 / ADM1250",
+      "equivalentCodes": [
+        "ADM3310",
+        "ADM3360"
+      ],
+      "sourcePage": 6,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "ADM-1120",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "ADM1130",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "ADM1270",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "ADM1170",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "ADM1240",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "ADM1250",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "FIS-1110",
+      "name": "Fisica General I-A",
+      "semester": 9,
+      "theoreticalHours": 3,
+      "practicalHours": 1,
+      "credits": 3,
+      "type": "elective",
+      "electiveSlot": "INF-ZZC0",
+      "prerequisiteExpression": "FIS0140 / FIS0510 / FIS0120 / FIS2210 / FIS0180, FIS0200 / FIS0120",
+      "equivalentCodes": [
+        "FIS1310",
+        "FIS2110"
+      ],
+      "sourcePage": 6,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "FIS-0140",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "FIS0510",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "FIS0120",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "FIS-2210",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "FIS0180",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "FIS0200",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "FIS0120",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "FIS-2210",
+      "name": "Lab De Fisica General I",
+      "semester": 9,
+      "theoreticalHours": 0,
+      "practicalHours": 2,
+      "credits": 1,
+      "type": "elective",
+      "electiveSlot": "INF-ZZC0",
+      "prerequisiteExpression": "FIS0120 / FIS0140 / FIS0180, FIS0200, FIS2110 / (FIS2110)",
+      "equivalentCodes": [
+        "FIS2122"
+      ],
+      "sourcePage": 6,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "FIS0120",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "FIS-0140",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "FIS0180",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "FIS0200",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "FIS2110",
+            "relationType": "prerequisite"
+          },
+          {
+            "courseCode": "FIS2110",
+            "relationType": "corequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-4110",
+      "name": "Lenguaje C",
+      "semester": 9,
+      "theoreticalHours": 3,
+      "practicalHours": 2,
+      "credits": 4,
+      "type": "elective",
+      "electiveSlot": "INF-ZZC0",
+      "prerequisiteExpression": "INF3240",
+      "equivalentCodes": [],
+      "sourcePage": 6,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-3240",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-4220",
+      "name": "Teoria De Los Compiladores",
+      "semester": 9,
+      "theoreticalHours": 3,
+      "practicalHours": 2,
+      "credits": 4,
+      "type": "elective",
+      "electiveSlot": "INF-ZZC0",
+      "prerequisiteExpression": "INF3240",
+      "equivalentCodes": [],
+      "sourcePage": 6,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-3240",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-4230",
+      "name": "Sistemas De Informacion",
+      "semester": 9,
+      "theoreticalHours": 3,
+      "practicalHours": 2,
+      "credits": 4,
+      "type": "elective",
+      "electiveSlot": "INF-ZZC0",
+      "prerequisiteExpression": null,
+      "equivalentCodes": [],
+      "sourcePage": 6,
+      "prerequisiteGroups": []
+    },
+    {
+      "code": "INF-5270",
+      "name": "Telecomunicaciones",
+      "semester": 9,
+      "theoreticalHours": 3,
+      "practicalHours": 2,
+      "credits": 4,
+      "type": "elective",
+      "electiveSlot": "INF-ZZC0",
+      "prerequisiteExpression": "INF4250",
+      "equivalentCodes": [],
+      "sourcePage": 6,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-4250",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "INF-5280",
+      "name": "Comercio Electronico",
+      "semester": 9,
+      "theoreticalHours": 3,
+      "practicalHours": 2,
+      "credits": 4,
+      "type": "elective",
+      "electiveSlot": "INF-ZZC0",
+      "prerequisiteExpression": "INF4250",
+      "equivalentCodes": [],
+      "sourcePage": 6,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "INF-4250",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    },
+    {
+      "code": "MAT-3930",
+      "name": "Teoria de las Probabilidades",
+      "semester": 9,
+      "theoreticalHours": 3,
+      "practicalHours": 2,
+      "credits": 4,
+      "type": "elective",
+      "electiveSlot": "INF-ZZC0",
+      "prerequisiteExpression": "EST2110, MAT3570",
+      "equivalentCodes": [],
+      "sourcePage": 6,
+      "prerequisiteGroups": [
+        [
+          {
+            "courseCode": "EST-2110",
+            "relationType": "prerequisite"
+          }
+        ],
+        [
+          {
+            "courseCode": "MAT-3570",
+            "relationType": "prerequisite"
+          }
+        ]
+      ]
+    }
+  ],
+  "electiveSlots": [
+    {
+      "code": "INF-ZZA0",
+      "name": "Asignatura Optativa - Septimo Semestre",
+      "semester": 7,
+      "requiredCourseCount": 1,
+      "nominalCredits": 3,
+      "optionCodes": [
+        "ADM-1120",
+        "ECN-1100",
+        "FIL-1240"
+      ],
+      "sourcePage": 4
+    },
+    {
+      "code": "INF-ZZB0",
+      "name": "Asignatura Optativa - Octavo Semestre",
+      "semester": 8,
+      "requiredCourseCount": 1,
+      "nominalCredits": 5,
+      "optionCodes": [
+        "INF-5180",
+        "INF-5190",
+        "INF-5290",
+        "INF-6100",
+        "MAT-3600",
+        "MAT-4940"
+      ],
+      "sourcePage": 4
+    },
+    {
+      "code": "INF-ZZC0",
+      "name": "Asignatura Optativa - Noveno Semestre",
+      "semester": 9,
+      "requiredCourseCount": 1,
+      "nominalCredits": 4,
+      "optionCodes": [
+        "ADM-3350",
+        "FIS-1110",
+        "FIS-2210",
+        "INF-4110",
+        "INF-4220",
+        "INF-4230",
+        "INF-5270",
+        "INF-5280",
+        "MAT-3930"
+      ],
+      "sourcePage": 4
+    }
+  ],
+  "thesis": {
+    "courseCode": "INF-7010",
+    "credits": 8,
+    "sourceLabel": "Tesis de Grado o Curso Equival",
+    "sourcePage": 5
+  },
+  "catalogReview": {
+    "externalPrerequisiteCodesConfirmedByProjectOwner": true,
+    "prerequisiteCodesOutsideCurrentCatalog": [
+      "ADM1170",
+      "ADM1240",
+      "ADM1250",
+      "ADM1270",
+      "BIO0170",
+      "BIO0180",
+      "FIS0200",
+      "IDI0210",
+      "INF2120",
+      "MAT0110",
+      "MAT1200",
+      "MAT2840",
+      "MAT3510",
+      "MAT3520"
+    ],
+    "itemsToVerify": [
+      {
+        "courseCode": "INF-5190",
+        "sourcePage": 5,
+        "issue": "The source lists INF5180 and (INF5180) as separate comma-delimited requirements, which parses as both prerequisite and corequisite for the same course."
+      },
+      {
+        "sourcePage": 1,
+        "issue": "The source expresses prerequisite requirements for INF-2060 and INF-2070 as the same course either passed or taken concurrently; preserve the source notation pending confirmation."
+      }
+    ],
+    "prerequisiteCodesNote": "The project owner confirmed the codes are correct. Their source expressions are retained; they are outside this version of the curriculum and should not be force-mapped to another course.",
+    "note": "The codes are confirmed as present in the official prerequisite expressions. The expressions for INF-5190 and INF-2060/INF-2070 are preserved verbatim pending future clarification."
+  }
+}

@@ -53,7 +53,7 @@ El detalle de los hallazgos está en [`revision-y-hoja-de-ruta.md`](./revision-y
 | Fórmula del índice | Código fijo vs configuración | Función pura + parámetros versionados en base de datos | 7 |
 | Fuente del pensum | PDF oficial, portal, coordinación | Documento oficial con `source_url` y `verified_at`; nunca “de memoria” | 0 |
 | Despliegue | VPS, Render/Railway/Fly.io, Docker | Decidir en Fase 12; dejar todo dockerizado desde Fase 2 | 12 |
-| Registro | Abierto vs solo UASD | Empezar con registro abierto y datos de prueba; verificación institucional después | 0 |
+| Registro | Abierto vs solo UASD | Desarrollo local con datos ficticios; no publicar hasta que el producto esté terminado | 0 |
 
 ## Mapa de fases
 
@@ -91,42 +91,38 @@ El detalle de los hallazgos está en [`revision-y-hoja-de-ruta.md`](./revision-y
 
 **Objetivo:** convertir las reglas de la UASD en una especificación verificable antes de programarlas.
 
+**Estado: completada para el MVP.** La fórmula del índice, las convalidaciones y dos expresiones de requisitos pendientes se reservan para las fases en que se implementen esas funciones.
+
 ### Tareas
 
-- [ ] Confirmar el plan vigente de **Licenciatura en Informática**: código, nombre, créditos totales, semestres, materias, optativas y trabajo de grado.
-- [ ] Identificar la fuente oficial de cada dato (PDF, coordinación, portal) y registrar `source_url` y fecha de verificación.
-- [ ] Definir la **escala de calificaciones** (numérica, literal o mixta) y la **nota mínima aprobatoria**.
-- [ ] Documentar la **fórmula del índice** con ejemplos calculados a mano:
-  - ¿Qué entra en el numerador y el denominador?
-  - ¿Cómo se cuentan las materias repetidas?
-  - ¿Qué pasa con retiros, incompletos, convalidaciones y transferencias?
-  - ¿Cuántos decimales y qué tipo de redondeo usa la UASD?
-- [ ] Definir los **estados académicos** de un intento: cursando, aprobada, reprobada, retirada, incompleta, convalidada/transferida.
-- [ ] Confirmar las reglas de **repetición**: ¿se puede repetir una aprobada? ¿cuántas veces? ¿qué nota prevalece?
-- [ ] Confirmar los tipos de **prerrequisito**: todos obligatorios (AND), alternativas (OR), correquisitos, nota mínima, créditos mínimos, índice mínimo u otras excepciones.
-- [ ] Definir cómo se manejan las **optativas**: cupos, créditos, listado permitido, sustituciones.
-- [ ] Confirmar los **períodos académicos** (semestral, verano), sus códigos y fechas.
-- [ ] Decidir si se modelará la **oferta real** por período (asignaturas realmente abiertas, secciones, horarios, recinto).
-- [ ] Definir el **alcance del MVP** y qué queda fuera.
-- [ ] Recolectar 3–5 historiales reales **anonimizados** para usarlos como casos de prueba.
-- [ ] Definir la postura de privacidad: consentimiento, retención, exportación y eliminación de datos.
+- [x] Registrar el plan 200820 como vigente para el alcance inicial y transcribir sus materias, equivalencias, optativas y requisitos en [`../database/catalogo-plan-200820.json`](../database/catalogo-plan-200820.json).
+- [x] Registrar fuente oficial, URL, páginas de origen y fecha de cotejo en el catálogo.
+- [x] Definir estados de avance: `in_progress`, `passed`, `failed`, `withdrawn`, `incomplete`; el índice y la escala quedan aplazados.
+- [x] Conservar intentos repetidos sin reemplazar el historial; solo `passed` satisface la materia y `withdrawn` no elimina el registro.
+- [x] Registrar las convenciones del plan para AND, OR y correquisitos; marcar códigos sin correspondencia y notaciones dudosas para revisión antes de activar elegibilidad.
+- [x] Definir que se puede cursar más de una opción optativa, pero una aprobada de la lista basta para completar cada espacio.
+- [x] Definir primer semestre, verano y segundo semestre por año, con fechas aproximadas configurables y selección/corrección manual.
+- [x] Definir el alcance inicial: desarrollo/pruebas locales con datos ficticios, sin acceso público ni oferta académica real.
+- [x] Crear historiales sintéticos de prueba para validar avance, repetición, retiro y prerrequisitos.
+- [x] Confirmar que los códigos de prerrequisito ajenos al plan 200820 son correctos; conservarlos separados y no forzar mapeos.
+- [x] Registrar las expresiones dudosas de `INF-5190` y `INF-2060`/`INF-2070` para revisarlas antes de activar elegibilidad.
 
 ### Entregables
 
-- `docs/reglas-academicas.md` con la fuente oficial, escala, fórmula, estados, repetición, prerrequisitos y optativas.
-- Un archivo de **casos de referencia** (notas, créditos, índice esperado) revisado manualmente.
+- `docs/reglas-academicas.md` y `database/catalogo-plan-200820.json` con fuente, catálogo y reglas confirmadas.
 - Lista de decisiones cerradas y lista de supuestos pendientes.
 
 ### Criterios de salida
 
-- No queda ninguna regla crítica “supuesta” sin responsable y fecha de validación.
-- Los casos de referencia permiten calcular el índice a mano y compararlo con el futuro motor.
+- Las reglas de alcance, intentos, períodos, optativas y avance están documentadas; los rangos académicos se muestran como aproximados y corregibles.
+- El catálogo transcrito coincide con los totales y datos visibles del documento; los códigos externos y dos notaciones dudosas quedan registrados como limitaciones explícitas para la elegibilidad.
+- Los historiales sintéticos permiten probar progreso, repetición, retiro y bloqueos.
 - El plan de Informática está identificado sin ambigüedad (versión y vigencia).
 
 ### Riesgos y notas
 
 - Si el pensum oficial no está disponible, **no inventar datos**: usar un plan marcado como “borrador” y no publicarlo.
-- La fórmula del índice y la escala deben quedar escritas con ejemplos; “ya veremos” es el error más caro en esta fase.
+- La fórmula y escala del índice están aplazadas según decisión del proyecto; no incluirlas como bloqueo de esta fase.
 
 ---
 
@@ -134,43 +130,47 @@ El detalle de los hallazgos está en [`revision-y-hoja-de-ruta.md`](./revision-y
 
 **Objetivo:** acordar qué se construye, cómo se expone y con qué decisiones técnicas.
 
+**Estado: completada y aprobada.** Esta fase definió el alcance y las decisiones técnicas; la implementación empieza en la Fase 2.
+
 ### Tareas
 
-- [ ] Escribir historias de usuario para visitante, estudiante y administrador/editor de catálogo.
-- [ ] Definir los flujos del MVP:
+- [x] Escribir historias de usuario para estudiante y administrador/editor de catálogo; el visitante público se excluye durante el desarrollo local.
+- [x] Definir los flujos del MVP:
   - Registro e inicio de sesión.
   - Onboarding: elegir carrera y versión del plan.
   - Registrar/editar un intento (período, estado, nota, fechas).
   - Ver avance por semestre del plan.
-  - Ver índice estimado y su desglose.
+  - El índice y su desglose quedan explícitamente fuera del MVP actual y se retoman en Fase 7.
   - Ver materias elegibles y bloqueadas con explicación.
   - Crear una propuesta de carga para el próximo período.
-- [ ] Definir qué **no** hace el MVP (por ejemplo: inscripción oficial, horarios reales, pagos).
-- [ ] Definir permisos y reglas de acceso (estudiante solo ve lo suyo; admin edita catálogo).
-- [ ] Borrador de **contratos de API v1** (OpenAPI o documento equivalente):
+- [x] Definir qué **no** hace el MVP (inscripción oficial, horarios reales, pagos, índice, acceso público y otras carreras).
+- [x] Definir permisos y reglas de acceso (estudiante solo ve lo suyo; admin publica catálogo; no se acepta ID de estudiante del cliente).
+- [x] Crear borrador de **contratos de API v1** en [`api-v1.yaml`](./api-v1.yaml):
   - `POST /auth/register`, `POST /auth/login`, `POST /auth/logout`, `GET /auth/me`.
   - `GET /careers`, `GET /careers/:id/curricula`, `GET /curricula/:id/courses`.
-  - `GET /me/curricula`, `GET /me/attempts`, `POST /me/attempts`, `PATCH /me/attempts/:id`, `DELETE /me/attempts/:id`.
-  - `GET /me/progress`, `GET /me/index-estimate`, `GET /me/eligibility`.
+  - `GET /me/curriculum`, `GET /me/attempts`, `POST /me/attempts`, `PATCH /me/attempts/:id` (corregir o retirar; conservar historial).
+  - `GET /me/progress`, `GET /me/eligibility`.
   - `GET/POST/PATCH/DELETE /me/study-plans`.
-- [ ] Definir convenciones: fechas ISO 8601, zona horaria `America/Santo_Domingo`, decimales, errores, paginación e idempotencia.
-- [ ] Elegir ORM y estrategia de migraciones; registrar la decisión en un ADR.
-- [ ] Definir estructura del repositorio y dependencias entre capas.
-- [ ] Definir estrategia de pruebas y criterios de aceptación por flujo.
-- [ ] Hacer wireframes de baja fidelidad de las pantallas principales.
+- [x] Definir convenciones iniciales: ISO 8601, zona `America/Santo_Domingo`, períodos explícitos, errores Problem Details y reglas de propiedad.
+- [x] Aprobar Prisma y migraciones PostgreSQL (`ADR-001`).
+- [x] Aprobar sesiones del servidor almacenadas en PostgreSQL (`ADR-002`).
+- [x] Aprobar npm workspaces conservando inicialmente `backend/` y `frontend/` (`ADR-003`).
+- [x] Aprobar Vitest + Supertest + Playwright (`ADR-004`) y API REST/OpenAPI (`ADR-005`).
+- [x] Definir estrategia de pruebas y criterios de aceptación por flujo, pendiente de configurar tooling en Fase 2.
+- [x] Hacer wireframes de baja fidelidad en [`wireframes-mvp.md`](./wireframes-mvp.md).
 
 ### Entregables
 
-- `docs/especificacion-mvp.md`.
-- `docs/api-v1.md` o `openapi.yaml`.
-- `docs/decisiones/` con ADRs de ORM, sesión, estructura y testing.
-- Wireframes o bocetos de las pantallas.
+- [`especificacion-mvp.md`](./especificacion-mvp.md).
+- [`api-v1.yaml`](./api-v1.yaml).
+- [`decisiones/`](./decisiones/) con propuestas ADR de ORM, sesión, estructura, pruebas y API.
+- [`wireframes-mvp.md`](./wireframes-mvp.md).
 
 ### Criterios de salida
 
 - Cada flujo del MVP tiene criterios de aceptación verificables.
-- Los contratos de API permiten trabajar backend y frontend en paralelo.
-- Las decisiones técnicas tienen una justificación escrita y una alternativa descartada.
+- El contrato de API permite trabajar backend y frontend en paralelo.
+- Las decisiones técnicas tienen justificación, alternativa y aprobación documentadas; se puede iniciar la Fase 2.
 
 ---
 
@@ -400,10 +400,10 @@ El detalle de los hallazgos está en [`revision-y-hoja-de-ruta.md`](./revision-y
   - [ ] Índice por período (si aplica).
   - [ ] Créditos considerados e ignorados.
 - [ ] Mostrar desglose: materia, nota, créditos, puntos de calidad y aporte.
-- [ ] Redondear exactamente como la UASD (definir en Fase 0).
+- [ ] Redondear exactamente como la UASD (documentar y validar antes de implementar esta fase).
 - [ ] Comparar la estimación con el índice oficial cuando el estudiante lo conozca.
 - [ ] Guardar snapshots opcionales por período para comparar evolución.
-- [ ] Pruebas con los casos de referencia de Fase 0, incluyendo casos límite.
+- [ ] Pruebas con casos de referencia validados para esta fase, incluyendo casos límite.
 
 ### Entregables
 
@@ -645,8 +645,7 @@ El detalle de los hallazgos está en [`revision-y-hoja-de-ruta.md`](./revision-y
 ## Checklist de arranque (próximos 7 días)
 
 - [ ] Responder el cuestionario de reglas académicas de Fase 0.
-- [ ] Conseguir el pensum oficial vigente de Licenciatura en Informática.
-- [ ] Confirmar la fórmula del índice con 2–3 ejemplos reales.
+- [x] Registrar como referencia inicial el plan 200820 del catálogo oficial de Licenciatura en Informática.
 - [ ] Decidir ORM, sesión y estructura del repositorio.
 - [ ] Sacar `node_modules/` y `.env` del control de versiones; rotar secretos.
 - [ ] Crear `docs/reglas-academicas.md` y `docs/fuente-pensum.md`.
@@ -659,7 +658,7 @@ El detalle de los hallazgos está en [`revision-y-hoja-de-ruta.md`](./revision-y
 - **Versión del plan:** instantánea inmutable del pensum; los cambios curriculares crean otra versión.
 - **Período académico:** semestre, trimestre o verano con fechas y código (por ejemplo, `2026-1`).
 - **Intento:** una vez que un estudiante cursa una materia en un período; puede haber varios.
-- **Estado del intento:** cursando, aprobada, reprobada, retirada, incompleta, convalidada/transferida.
+- **Estado del intento:** cursando, aprobada, reprobada, retirada/cancelada o incompleta. Una equivalencia o convalidación se registra por separado, no como intento.
 - **Prerrequisito:** condición que debe cumplirse antes de cursar una materia; puede ser un curso aprobado, una nota mínima, créditos o índice.
 - **Correquisito:** materia que debe cursarse junto con otra.
 - **Elegibilidad:** cumplir las condiciones académicas para cursar una materia.

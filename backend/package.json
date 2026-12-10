@@ -4,8 +4,13 @@
   "description": "Proyecto donde podremos dar seguimiento a las materias faltantes de la carrera, en honor a alguien especial",
   "main": "index.js",
   "type": "module",
+  "private": true,
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "tsx watch index.ts",
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "build": "tsc -p tsconfig.json"
   },
   "author": "Rey",
   "license": "ISC",
@@ -19,6 +24,15 @@
     "pg": "^8.23.1"
   },
   "devDependencies": {
-    "nodemon": "^3.1.11"
+    "@types/bcrypt": "^6.0.0",
+    "@types/cookie-parser": "^1.4.10",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^26.6.11",
+    "@types/pg": "^8.23.1",
+    "nodemon": "^3.1.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
   }
 }

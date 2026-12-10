@@ -1,0 +1,8 @@
+{
+  "name": "plan-de-estudio-uasd",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "backend"
+  ]
+}
